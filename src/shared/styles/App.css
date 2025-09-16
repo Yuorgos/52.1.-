@@ -1,0 +1,63 @@
+/* Вынесено из src/App.css для примера */
+body {
+  background: linear-gradient(120deg, #0a0a2a 0%, #1e2a78 40%, #6e3b9e 80%, #e0c3fc 100%);
+  min-height: 100vh;
+}
+
+.blog-bg,
+.blog-bg * {
+  color: #fff !important;
+}
+
+.blog-bg button {
+  color: #222 !important;
+}
+
+.blog-bg input,
+.blog-bg textarea {
+  display: block;
+  max-width: 500px;
+  width: 100%;
+  margin: 24px auto;
+  box-sizing: border-box;
+  color: #fff;
+  background: #222;
+  border: 2px solid #fff;
+}
+
+.blog-bg {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 100vh;
+  padding: 32px 0;
+}
+
+.blog-bg h1,
+.blog-bg h2,
+.blog-bg p {
+  text-align: center;
+}
+
+.blog-bg form,
+.blog-bg input,
+.blog-bg textarea,
+.blog-bg button {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.blog-bg ul {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.blog-bg .post-details {
+  background: #222;
+  color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  padding: 24px;
+  margin-top: 24px;
+}

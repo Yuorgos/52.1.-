@@ -1,0 +1,143 @@
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  z-index: 10;
+  background: rgba(255,255,255,0.95);
+}
+.auth-form-bg {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+
+.auth-form {
+  background: rgba(60, 20, 80, 0.65);
+  padding: 32px 28px;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.12);
+  display: flex;
+  flex-direction: column;
+  width: 320px;
+  color: #fff;
+  align-self: center;
+  margin: 0 auto;
+}
+.auth-form h2 {
+  color: #fff;
+  font-size: 2rem;
+  margin-bottom: 18px;
+}
+.auth-form label {
+  margin-bottom: 4px;
+  margin-top: 12px;
+  font-size: 1.1rem;
+}
+.auth-form input {
+  padding: 8px;
+  border-radius: 6px;
+  border: none;
+  margin-bottom: 8px;
+  font-size: 1rem;
+  width: 300px;
+  box-sizing: border-box;
+}
+.auth-form textarea {
+  width: 300px;
+  min-height: 120px;
+  box-sizing: border-box;
+  margin-bottom: 8px;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+.auth-btn {
+  margin-top: 16px;
+  background: #4da3ff;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 0;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.auth-btn:hover {
+  background: #357ae8;
+}
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.blog-bg {
+  background: rgba(255,255,255,0.02);
+  min-height: 90vh;
+  border-radius: 8px;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.04);
+  position: relative;
+  z-index: 1;
+  backdrop-filter: blur(12px);
+}
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+body {
+  background: linear-gradient(120deg, #0a0a2a 0%, #1e2a78 40%, #6e3b9e 80%, #e0c3fc 100%);
+  min-height: 100vh;
+}
+.blog-bg ul li {
+  color: #fff;
+}
+.blog-bg ul a {
+  color: #fff;
+}
+.blog-bg h1,
+.blog-bg h2,
+.blog-bg h3,
+.blog-bg h4,
+.blog-bg h5,
+.blog-bg h6,
+.blog-bg p {
+  color: #fff;
+}
